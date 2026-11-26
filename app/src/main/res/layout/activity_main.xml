@@ -4,17 +4,20 @@
     android:layout_width="match_parent"
     android:orientation="vertical"
     android:background="#FFCCFF"
-    android:padding="16dp" >
+    android:padding="16dp"
+    android:id="@+id/main"
+    >
 
     <!-- ส่วนของจอแสดงผล -->
     <TextView
+        android:id="@+id/txtDisplay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="16dp"
         android:text="0"
         android:textSize="36sp"
         android:textColor="@color/white"
-        android:layout_gravity="end"
+        android:gravity="end"
         android:background="#2A3037"
         android:layout_marginBottom="12dp"/>
 
